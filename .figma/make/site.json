@@ -1,0 +1,11 @@
+{
+  "title": "Jayaraman | Front-End Developer & UI/UX Specialist Portfolio",
+  "description": "Portfolio of Jayaraman - Front-End Developer and UI/UX Specialist showcasing modern responsive web applications, interactive web projects, and full-stack solutions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

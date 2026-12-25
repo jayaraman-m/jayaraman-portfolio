@@ -1,0 +1,7 @@
+.figma
+node_modules
+dist
+.git
+.github
+pnpm-lock.yaml
+README.md
