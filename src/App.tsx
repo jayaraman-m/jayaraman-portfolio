@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { profileImg } from './profileImage'
+import { legendaryLogo } from './legendaryLogo'
 
 // ── Icons (inline SVG components) ────────────────────────────────────────────
 
@@ -460,7 +461,7 @@ function Navbar() {
         {/* Logo with Legendary One Brand Mark */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, cursor: 'pointer' }} onClick={() => scrollTo('home')}>
           <div style={{ width: 40, height: 40, borderRadius: 12, overflow: 'hidden', border: '2px solid rgba(192, 132, 252, 0.75)', boxShadow: '0 0 16px rgba(168,85,247,0.45)', background: '#000000', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 3 }}>
-            <img src="/legendaryone-logo.png" alt="Legendary One Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+            <img src={legendaryLogo} alt="Legendary One Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
           </div>
           <span style={{ fontWeight: 700, fontSize: 18, color: '#FFFFFF' }}>Jayaraman<span style={{ color: '#C084FC' }}>.</span></span>
         </div>
@@ -2454,7 +2455,7 @@ function Footer() {
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 18 }}>
               <div style={{ width: 40, height: 40, borderRadius: 12, overflow: 'hidden', border: '2px solid rgba(192, 132, 252, 0.75)', boxShadow: '0 0 16px rgba(168,85,247,0.45)', background: '#000000', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 3 }}>
-                <img src="/legendaryone-logo.png" alt="Legendary One Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                <img src={legendaryLogo} alt="Legendary One Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
               </div>
               <span style={{ fontWeight: 700, fontSize: 18, color: 'white' }}>Jayaraman<span style={{ color: '#C084FC' }}>.</span></span>
             </div>
